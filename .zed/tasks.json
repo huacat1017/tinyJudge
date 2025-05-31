@@ -1,0 +1,9 @@
+[
+  {
+    "label": "run cpp",
+    "command": "./br.sh",
+    "args": ["${ZED_RELATIVE_FILE}"],
+    "reveal": "always",
+    "tags": ["cpp"]
+  }
+]

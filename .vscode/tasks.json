@@ -16,7 +16,7 @@
             "label": "C/C++: g++ build active file",
             "command": "${workspaceFolder}/b.sh",
             "args": [
-                "${fileBasenameNoExtension}",
+                "${relativeFileDirname}/${fileBasenameNoExtension}",
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
