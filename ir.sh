@@ -12,7 +12,7 @@ if [ -e $foldername/$filename.out ]
 then
     time ./bin/$filename < $foldername/$filename.in > $foldername/"$filename"_run.out
     echo "-----------"
-    diff --color -B -u $foldername/$filename.out $foldername/"$filename"_run.out
+    diff --color -u <(sed -e '$a\' $foldername/$filename.out) <(sed -e '$a\' $foldername/"$filename"_run.out)
     if [ $? -eq 0 ]; then
         echo -e "${GREEN}Accepted${NOCOLOR}"
     else
