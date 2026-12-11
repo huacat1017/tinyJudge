@@ -1,0 +1,13 @@
+[
+    {
+        "label": "Debug Current C++ File",
+        "program": "bin/$ZED_STEM",
+        "adapter": "CodeLLDB",
+        "build": {
+            "command": "./b.sh",
+            "args": ["$ZED_RELATIVE_DIR/$ZED_STEM"],
+            "cwd": "$ZED_WORKTREE_ROOT",
+        },
+        "request": "launch",
+    },
+]

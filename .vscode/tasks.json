@@ -1,17 +1,6 @@
 {
     "tasks": [
         {
-            "label": "cl.exe build single file",
-            "type": "shell",
-            "command": "${workspaceFolder}/build_msvc.bat",
-            "args": [
-                "${fileBasenameNoExtension}"
-            ],
-            "options": {
-                "cwd": "${workspaceFolder}"
-            }
-        },
-        {
             "type": "shell",
             "label": "C/C++: g++ build active file",
             "command": "${workspaceFolder}/b.sh",
@@ -28,10 +17,10 @@
         },
         {
             "type": "shell",
-            "label": "C/C++: MinGW g++ build active file",
-            "command": "${workspaceFolder}/build_mingw.bat",
+            "label": "C/C++: g++ build and run",
+            "command": "${workspaceFolder}/br.sh",
             "args": [
-                "${fileBasenameNoExtension}"
+                "${relativeFileDirname}/${fileBasenameNoExtension}",
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
